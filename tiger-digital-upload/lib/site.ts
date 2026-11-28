@@ -278,7 +278,12 @@ export const testimonials = [
   },
 ];
 
-export const team = [
+/**
+ * `photo` is optional. Someone joins before a headshot exists, and the grid
+ * shows their initials until one does, rather than holding them off the page
+ * or putting up a portrait that does not match the others.
+ */
+export const team: { name: string; role: string; photo?: string; bio: string }[] = [
   {
     name: "Joe DiMarino",
     role: "Founder & CEO",
@@ -308,6 +313,20 @@ export const team = [
     role: "Accounting Director",
     photo: "/team/gina.webp",
     bio: "Gina is a seasoned educator who continues to work in the education field and supports Next Set Digital part time.",
+  },
+  {
+    name: "Jacob Rob",
+    role: "Account Executive",
+    // No headshot yet: the photo supplied was an action shot from his service,
+    // which cannot be cropped into the head and shoulders portrait the rest of
+    // the grid uses.
+    bio: "Jacob is a former active duty infantry officer in the US Army, where he built his leadership and problem-solving experience. He graduated from the Princeton School of Public and International Affairs with highest honors, concentrating in environmental studies with a minor in Latin American studies.",
+  },
+  {
+    name: "Liam Hoffman",
+    role: "Strategy and Innovation Intern",
+    photo: "/team/liam.webp",
+    bio: "Liam is a junior at Princeton University in the School of Public and International Affairs, where he plays on the rugby team. He brings experience in technology and entrepreneurship.",
   },
 ];
 
