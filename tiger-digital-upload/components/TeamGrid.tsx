@@ -14,20 +14,40 @@ import { team } from "@/lib/site";
  * way these were actually shot, head and shoulders, and it is cut to stay clear
  * of the navy ring baked into the oval.
  */
+const initials = (name: string) =>
+  name
+    .split(" ")
+    .map((part) => part[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
+
 export default function TeamGrid({ limit }: { limit?: number }) {
   const list = limit ? team.slice(0, limit) : team;
   return (
     <ul className="grid gap-x-10 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
       {list.map((m) => (
         <li key={m.name}>
-          <Image
-            src={m.photo}
-            alt={`${m.name}, ${m.role} at Next Set Digital`}
-            width={480}
-            height={600}
-            sizes="176px"
-            className="h-[13.75rem] w-44 rounded-lg border border-line bg-cream object-cover"
-          />
+          {m.photo ? (
+            <Image
+              src={m.photo}
+              alt={`${m.name}, ${m.role} at Next Set Digital`}
+              width={480}
+              height={600}
+              sizes="176px"
+              className="h-[13.75rem] w-44 rounded-lg border border-line bg-cream object-cover"
+            />
+          ) : (
+            /* No headshot yet. Initials in the same frame, so the row keeps its
+               rhythm instead of leaving a hole. Marked aria-hidden because the
+               name is already the next thing a screen reader reads. */
+            <div
+              className="h-[13.75rem] w-44 rounded-lg border border-line bg-cream flex items-center justify-center"
+              aria-hidden
+            >
+              <span className="display text-4xl text-muted">{initials(m.name)}</span>
+            </div>
+          )}
           <h3 className="mt-6 font-display font-bold text-lg tracking-tight">{m.name}</h3>
           <p className="mt-1.5 text-sm text-swell font-semibold">{m.role}</p>
           <p className="mt-4 text-muted leading-relaxed text-sm">{m.bio}</p>
