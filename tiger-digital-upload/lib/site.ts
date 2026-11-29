@@ -297,6 +297,24 @@ export const team: { name: string; role: string; photo?: string; bio: string }[]
     bio: "Marv has extensive experience in digital marketing and web development, with a focus on increasing online visibility and generating qualified leads. Google Ads Certified, specializing in SEO, PPC, social, email, and website optimization.",
   },
   {
+    name: "Jacob Rob",
+    role: "Account Executive",
+    photo: "/team/jacob.webp",
+    bio: "Jacob is a former active duty infantry officer in the US Army, where he built his leadership and problem-solving experience. He graduated from the Princeton School of Public and International Affairs with highest honors, concentrating in environmental studies with a minor in Latin American studies.",
+  },
+  {
+    name: "Gina Cooney",
+    role: "Accounting Director",
+    photo: "/team/gina.webp",
+    bio: "Gina is a seasoned educator who continues to work in the education field and supports Next Set Digital part time.",
+  },
+  {
+    name: "Liam Hoffman",
+    role: "Strategy and Innovation Intern",
+    photo: "/team/liam.webp",
+    bio: "Liam is a junior at Princeton University in the School of Public and International Affairs, where he plays on the rugby team. He brings experience in technology and entrepreneurship.",
+  },
+  {
     name: "Santiago Mendoza",
     role: "Operations Associate, Paid Media",
     photo: "/team/santiago.webp",
@@ -307,24 +325,6 @@ export const team: { name: string; role: string; photo?: string; bio: string }[]
     role: "Operations Associate",
     photo: "/team/kyle.webp",
     bio: "Kyle holds a Bachelor's degree in Mechanical Engineering and specializes in operational strategy and systems optimization, keeping every project running smoothly across the team.",
-  },
-  {
-    name: "Gina Cooney",
-    role: "Accounting Director",
-    photo: "/team/gina.webp",
-    bio: "Gina is a seasoned educator who continues to work in the education field and supports Next Set Digital part time.",
-  },
-  {
-    name: "Jacob Rob",
-    role: "Account Executive",
-    photo: "/team/jacob.webp",
-    bio: "Jacob is a former active duty infantry officer in the US Army, where he built his leadership and problem-solving experience. He graduated from the Princeton School of Public and International Affairs with highest honors, concentrating in environmental studies with a minor in Latin American studies.",
-  },
-  {
-    name: "Liam Hoffman",
-    role: "Strategy and Innovation Intern",
-    photo: "/team/liam.webp",
-    bio: "Liam is a junior at Princeton University in the School of Public and International Affairs, where he plays on the rugby team. He brings experience in technology and entrepreneurship.",
   },
 ];
 
