@@ -310,7 +310,7 @@ export const team: { name: string; role: string; photo?: string; bio: string }[]
   },
   {
     name: "Liam Hoffman",
-    role: "Strategy and Innovation Director",
+    role: "Strategy and Innovation Associate",
     photo: "/team/liam.webp",
     bio: "Liam is a junior at Princeton University in the School of Public and International Affairs, where he plays on the rugby team. He brings experience in technology and entrepreneurship.",
   },
