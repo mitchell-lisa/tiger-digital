@@ -195,9 +195,12 @@ export const homeResults: {
     basis: "3 clients, April to July 2026. Measured in SEMrush.",
   },
   {
-    value: "23",
-    teaser: "location pages built",
-    label: "location landing pages built to reach priority markets",
+    value: "1,000+",
+    teaser: "city pages built for one client",
+    label:
+      "city landing pages built for one client, each with a direct path to request a quote",
+    basis:
+      "January to December 2026. 90+ of those city markets went on to generate leads. The full write-up is in the case study below.",
   },
 ];
 
