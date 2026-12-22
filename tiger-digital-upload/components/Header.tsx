@@ -10,7 +10,7 @@ const nav = [
   { href: "/services", label: "Services" },
   { href: "/search-funds", label: "Search Funds" },
   { href: "/marketing-diligence", label: "Marketing Diligence" },
-  { href: "/#results", label: "Results" },
+  { href: "/case-studies", label: "Case Studies" },
   { href: "/team", label: "Team" },
   { href: "/contact", label: "Contact" },
 ];

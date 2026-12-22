@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { caseStudies } from "@/lib/case-studies";
 import { homeResults, reviewThreshold } from "@/lib/site";
 
 /**
@@ -32,6 +34,21 @@ export default function Results() {
             </div>
           ))}
         </div>
+
+        {/* The stat cards above are each a single number. This points at the
+            one result written up in full, which is where a buyer who wants the
+            method rather than the headline goes next. */}
+        {caseStudies[0] && (
+          <div className="mt-6 bg-paper border border-line rounded-lg p-6 md:p-7 flex flex-wrap items-center justify-between gap-5">
+            <div className="max-w-2xl">
+              <p className="eyebrow text-swell">Case study</p>
+              <p className="mt-2.5 text-lg leading-relaxed">{caseStudies[0].teaser}</p>
+            </div>
+            <Link href={`/case-studies/${caseStudies[0].slug}`} className="btn btn-outline shrink-0">
+              Read the case study
+            </Link>
+          </div>
+        )}
 
         <div className="mt-12 bg-ink text-white rounded-lg p-7 md:p-8 flex flex-wrap items-center gap-6 md:gap-10">
           <p className="stat text-4xl md:text-5xl text-first-light shrink-0">

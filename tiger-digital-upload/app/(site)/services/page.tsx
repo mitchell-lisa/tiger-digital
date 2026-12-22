@@ -3,6 +3,7 @@ import Link from "next/link";
 import { services, site } from "@/lib/site";
 import CTABand from "@/components/CTABand";
 import AdsResult from "@/components/AdsResult";
+import { caseStudiesForService } from "@/lib/case-studies";
 import Icon from "@/components/Icon";
 
 export const metadata: Metadata = {
@@ -85,6 +86,22 @@ export default function ServicesPage() {
               <AdsResult />
             </div>
           )}
+          {/* The written-up proof for this service line, where there is one.
+              Same placement as the ads screenshot above: the evidence sits
+              with the service it belongs to rather than in a separate pile. */}
+          {caseStudiesForService(s.slug).map((c) => (
+            <div key={c.slug} className="container-x pb-16 md:pb-24 -mt-4">
+              <div className="bg-ink text-white rounded-xl p-7 md:p-9 flex flex-wrap items-center justify-between gap-6">
+                <div className="max-w-xl">
+                  <p className="eyebrow text-first-light">Case study</p>
+                  <p className="mt-3 text-lg leading-relaxed">{c.teaser}</p>
+                </div>
+                <Link href={`/case-studies/${c.slug}`} className="btn btn-primary shrink-0">
+                  Read the case study
+                </Link>
+              </div>
+            </div>
+          ))}
         </section>
       ))}
 
