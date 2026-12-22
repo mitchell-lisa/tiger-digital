@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { tracks } from "@/lib/search-funds";
 import { getLandingPageSlugs } from "@/lib/landing-pages";
+import { caseStudies } from "@/lib/case-studies";
 
 /**
  * Revalidated hourly as a safety net. The Sanity webhook refreshes this within
@@ -21,6 +22,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const paths = [
     "",
     "/services",
+    "/case-studies",
+    ...caseStudies.map((c) => `/case-studies/${c.slug}`),
     "/marketing-diligence",
     "/search-funds",
     ...tracks.map((t) => `/search-funds/${t.slug}`),
